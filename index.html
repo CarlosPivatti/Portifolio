@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>SP Cenografia | Cenografia Premium</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Montserrat:wght@300;400;600&display=swap" rel="stylesheet">
+
+<style>
+:root{
+--gold:#e67e22;
+--dark:#0c0c0c;
+--white:#fff;
+}
+
+*{margin:0;padding:0;box-sizing:border-box;}
+
+body{
+font-family:'Montserrat',sans-serif;
+background:linear-gradient(180deg,#ffffff,#f5f5f5);
+padding: top 90px;
+}
+
+/* HEADER */
+header{
+top:0;
+width:100%;
+background:rgba(255,255,255,0.95);
+backdrop-filter:blur(10px);
+z-index:1000;
+padding:15px 0;border-bottom:1px solid #eee;
+text-align:center;
+}
+
+/* LOGO MELHORADA */
+.logo-box{
+display:inline-block;
+padding:10px 20px;
+background:#fff;
+border-radius:12px;
+box-shadow:0 10px 30px rgba(0,0,0,0.08);
+}
+
+.logo{
+max-height:200px;
+display:block;
+}
+
+/* MENU */
+nav ul{
+display:flex;
+justify-content:center;
+gap:60px;
+list-style:none;
+margin-top:40px;
+}
+
+nav a{
+text-decoration:none;
+color:#000;
+font-weight:600;
+font-size:1.25rem;
+letter-spacing:2px;
+}
+
+nav a:hover{color:var(--gold);}
+
+/* HERO */
+#hero{
+height:calc(100vh - 200px);
+background:
+linear-gradient(rgba(0,0,0,.6),rgba(0,0,0,.85)),
+url('assets/banner-hero.jpg') center/cover no-repeat;
+display:flex;
+align-items:center;
+justify-content:center;
+text-align:center;
+color:#fff;
+}
+
+.hero h1{
+font-family:'Playfair Display';
+font-size:clamp(2.2rem,5vw,4.5rem);
+margin-bottom:20px;
+}
+
+.hero p{
+color:#ddd;
+margin-bottom:30px;
+}
+
+/* BOTÃO */
+.btn{
+display:inline-block;
+padding:18px 45px;
+background:linear-gradient(45deg,#e67e22,#ff9f43);
+color:#fff;
+text-decoration:none;
+font-weight:700;
+letter-spacing:2px;
+border-radius:6px;
+}
+
+/* SEÇÕES */
+section{padding:100px 0;}
+.container{width:90%;max-width:1100px;margin:auto;text-align:center;}
+
+h2{
+font-family:'Playfair Display';
+font-size:2.5rem;
+margin-bottom:20px;
+}
+
+h2::after{
+content:'';
+display:block;
+width:60px;
+height:3px;
+background:var(--gold);
+margin:15px auto;
+}
+
+.highlight{color:var(--gold);}
+
+/* GRID */
+.grid{
+display:grid;
+gap:30px;
+margin-top:40px;
+}
+
+.grid-3{
+grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+}
+
+.card{
+background:#fff;
+padding:40px;
+border-radius:15px;
+box-shadow:0 15px 40px rgba(0,0,0,0.06);
+}
+
+/* PORTFÓLIO CORRIGIDO */
+.portfolio-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+gap:25px;
+margin-top:50px;
+}
+
+.portfolio-item{
+position:relative;
+border-radius:15px;
+overflow:hidden;
+box-shadow:0 20px 50px rgba(0,0,0,0.12);
+}
+
+/* IMAGEM */
+.portfolio-item img{
+width:100%;
+height:280px;
+object-fit:cover;
+transition:0.6s;
+}
+
+/* OVERLAY MELHORADO */
+.portfolio-item .overlay{
+position:absolute;
+bottom:0;
+left:0;
+width:100%;
+padding:20px;
+
+background:linear-gradient(
+transparent,
+rgba(0,0,0,0.75)
+);
+
+color:#fff;
+
+display:flex;
+flex-direction:column;
+align-items:flex-start;
+
+transform:translateY(0); /* sempre visível */
+}
+
+/* TEXTO */
+.overlay h3{
+font-size:1.2rem;
+margin-bottom:5px;
+}
+
+.overlay span{
+font-size:0.85rem;
+color:#ddd;
+}
+
+/* HOVER SUAVE */
+.portfolio-item:hover img{
+transform:scale(1.05);
+}
+
+/* CONTATO */
+#contato{
+background:#111;
+color:#fff;
+border-radius:20px;
+margin:80px auto;
+width:90%;
+max-width:1100px;
+padding:80px 30px;
+text-align:center;
+}
+
+#contato p{
+color:#ccc;
+margin-bottom:20px;
+}
+
+/* WHATS */
+.whatsapp{
+position:fixed;
+bottom:30px;
+right:30px;
+background:#25d366;
+color:#fff;
+padding:18px;
+border-radius:50%;
+}
+
+/* FOOTER */
+footer{
+background:#0c0c0c;
+color:#888;
+padding:60px 0;
+text-align:center;
+}
+</style>
+</head>
+
+<body>
+
+<a href="https://wa.me/5511969021108" class="whatsapp">📲</a>
+
+<header>
+
+<div class="logo-box">
+<img src="assets/logo.png" class="logo">
+</div>
+
+<nav>
+<ul>
+<li><a href="#hero">Início</a></li>
+<li><a href="#sobre">Empresa</a></li>
+<li><a href="#portfolio">Projetos</a></li>
+<li><a href="#servicos">Serviços</a></li>
+<li><a href="#contato">Contato</a></li>
+</ul>
+</nav>
+
+</header>
+
+<section id="hero">
+<div class="hero">
+<h1>Experiências Visuais que Elevam sua Marca</h1>
+<p>Cenografia e stands premium para eventos de alto impacto</p>
+<a href="#contato" class="btn">SOLICITAR PROJETO</a>
+</div>
+</section>
+
+<section id="sobre" class="container">
+<h2>Tradição que gera resultado</h2>
+<p>Há mais de <span class="highlight">30 anos</span> criando projetos que impressionam e convertem.</p>
+
+<div class="grid grid-3">
+<div class="card"><h3>+500 projetos</h3></div>
+<div class="card"><h3>30 anos</h3></div>
+<div class="card"><h3>100% entrega</h3></div>
+</div>
+</section>
+
+<section id="portfolio" class="container">
+<h2>Projetos que impressionam</h2>
+
+<<div class="portfolio-grid">
+
+  <div class="portfolio-item">
+    <img src="assets/projetos/jazam (12).jpg" alt="APAS SHOW 2025 - Stand com alto fluxo">
+    <div class="overlay">
+      <h3>APAS SHOW 2025</h3>
+      <span>Stand com alto fluxo</span>
+    </div>
+  </div>
+
+  <div class="portfolio-item">
+    <img src="assets/projetos/jazam (4).jpg" alt="APAS SHOW 2025 - Experiência de marca">
+    <div class="overlay">
+      <h3>APAS SHOW 2025</h3>
+      <span>Experiência de marca</span>
+    </div>
+  </div>
+
+  <div class="portfolio-item">
+    <img src="assets/projetos/jazam (6).jpg" alt="APAS SHOW 2025 - Projeto interativo">
+    <div class="overlay">
+      <h3>APAS SHOW 2025</h3>
+      <span>Projeto interativo</span>
+    </div>
+  </div>
+
+  <div class="portfolio-item">
+    <img src="assets/projetos/jazam (8).jpg" alt="APAS SHOW 2025 - Experiência imersiva">
+    <div class="overlay">
+      <h3>APAS SHOW 2025</h3>
+      <span>Experiência imersiva</span>
+    </div>
+  </div>
+
+  <div class="portfolio-item">
+    <img src="assets/projetos/kidszone (2).JPG" alt="APAS SHOW 2025 - Acabamento premium">
+    <div class="overlay">
+      <h3>APAS SHOW 2025</h3>
+      <span>Acabamento premium</span>
+    </div>
+  </div>
+
+    <div class="portfolio-item">
+    <img src="assets/projetos/kidszone (3).JPG" alt="APAS SHOW 2025 - Riqueza em detalhes">
+    <div class="overlay">
+      <h3>APAS SHOW 2025</h3>
+      <span>Riqueza em detalhes</span>
+    </div>
+  </div>
+
+  <div class="portfolio-item">
+    <img src="assets/projetos/kidszone (5).JPG" alt="APAS SHOW 2025 - Destaque em cores">
+    <div class="overlay">
+      <h3>APAS SHOW 2025</h3>
+      <span>Destaque em cores</span>
+    </div>
+  </div>
+</div>
+
+</section>
+
+<section id="servicos" class="container">
+<h2>Soluções completas</h2>
+
+<div class="grid grid-3">
+<div class="card"><h3>Stands Premium</h3></div>
+<div class="card"><h3>Cenografia</h3></div>
+<div class="card"><h3>Eventos Corporativos</h3></div>
+</div>
+</section>
+
+<section id="contato">
+<h2>Seu próximo evento começa aqui</h2>
+<p>Fale com nossa equipe e receba um projeto sob medida</p>
+<a href="https://wa.me/5511969021108" class="btn">FALAR NO WHATSAPP</a>
+</section>
+
+<footer>
+<p>© 2026 SP Cenografia e Montagens</p>
+</footer>
+
+</body>
+</html>
